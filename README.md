@@ -86,3 +86,4 @@ Different product (physical DTC instead of software seats), identical logic. Eac
 ## Related
 - [glanair-ops-case-study](https://github.com/suanyv/glanair-ops-case-study) — the system these plays run on
 - [glanair-sql-analysis](https://github.com/suanyv/glanair-sql-analysis) — the queries behind the metrics
+- [customer-success-playbook](https://github.com/suanyv/customer-success-playbook) — onboarding, health scoring, and churn plays derived from this system
