@@ -4,6 +4,8 @@ The GlanAir plays, organised the way a SaaS customer success team runs the journ
 **Sales handoff → Onboarding → Training content → Account health → Churn intervention → Product feedback → Growth.**
 Different product (physical DTC instead of software seats), identical logic. Each play: **Trigger → Action → Owner → Success metric**, plus the SaaS-CS equivalent it maps to.
 
+> **Context:** I ran the GlanAir pilot by hand and mostly reactively, then wrote this playbook from what I learned. The plays describe how I would run the operation proactively and at scale. The metrics are targets unless marked as pilot results.
+
 ---
 
 ## Stage 1 — Sales-to-Success handoff
@@ -29,7 +31,7 @@ Different product (physical DTC instead of software seats), identical logic. Eac
 **Trigger:** The same confusion arrives twice.
 **Action:** Build the asset once, deploy it forever. Flagship example: the defrost-cycle walkthrough video — the unit goes quiet during defrost, customers assumed it was broken, so a short video explaining exactly what it does turned a panic-message pattern into self-serve reassurance. Each recurring question became a knowledge-base entry (15 built, each traceable to a source case), feeding the AI agent so the next customer never has to ask.
 **Owner:** Customer Success Lead.
-**Success metric:** Deflection rate up, repeat-question volume down. Result achieved: ~50% reduction in repetitive case volume.
+**Success metric:** Deflection rate up, repeat-question volume down. Estimate from the pilot: around 50% of pre-sale questions could have been handled by self-serve content or the AI agent.
 
 *SaaS equivalent:* creating training tools — instructional videos, onboarding content, help docs — that scale customer knowledge beyond 1:1 sessions.
 
@@ -38,7 +40,7 @@ Different product (physical DTC instead of software seats), identical logic. Eac
 **Trigger:** Case activity, or the absence of it — scored continuously.
 **Action:** Health status computed as green / yellow / red from behavioural risk signals, not just satisfaction scores. Two signals proved most predictive: a customer asking about the defrost cycle (confusion that precedes a return attempt), and a customer going quiet after purchase (disengagement that precedes giving up). Either flips the account to yellow or red. Colour determines cadence: green = normal, yellow = check-in within 24h, red = immediate proactive outreach.
 **Owner:** Customer Success Lead.
-**Success metric:** Zero red accounts without a logged outreach; CSAT held at 5.0/5.0 across 30+ interactions.
+**Success metric:** Zero red accounts without a logged outreach; CSAT at 4.5 or above. Pilot result: five of the six recorded scores were 5/5.
 
 *SaaS equivalent:* engagement-based health scoring — feature-adoption gaps and usage drop-offs as churn predictors, monitored so the team acts on signal, not surprise.
 
@@ -78,7 +80,7 @@ Different product (physical DTC instead of software seats), identical logic. Eac
 | Time to first contact | Close → first Success touch | <1 hour |
 | Response time | Case open → first reply | <30 min |
 | Resolution rate | Cases closed without reopening | >95% |
-| CSAT | Avg satisfaction on resolved cases | ≥4.5 (held: 5.0) |
+| CSAT | Avg satisfaction on resolved cases | ≥4.5 |
 | Deflection rate | Inquiries self-served via video / FAQ / AI agent | Growing |
 | Saves | Return attempts intercepted pre-decision | Tracked per intervention |
 | Health coverage | Accounts with a current green/yellow/red status | 100% |
